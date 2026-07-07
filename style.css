@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    overflow:hidden;
+}
+
+/* Rain container */
+.rain{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    pointer-events:none;
+    z-index:0;
+}
+
+/* Each raindrop */
+.rain span{
+    position:absolute;
+    top:-120px;
+    width:2px;
+    height:40px;
+    background:white;
+    opacity:.5;
+    animation:fall linear infinite;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-120px);
+    }
+    to{
+        transform:translateY(110vh);
+    }
+}
+
+/* Content */
+.hero{
+    position:relative;
+    z-index:10;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.small{
+    color:#bbb;
+    letter-spacing:6px;
+    margin-bottom:20px;
+}
+
+.title{
+    font-size:110px;
+    line-height:.9;
+    font-weight:800;
+}
+
+.white{
+    display:block;
+    color:#fff;
+}
+
+.outline{
+    display:block;
+    color:transparent;
+    -webkit-text-stroke:2px #fff;
+}
+
+.desc{
+    color:#ccc;
+    font-size:24px;
+    margin:30px 0;
+    max-width:700px;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.buttons a{
+    text-decoration:none;
+    padding:16px 40px;
+    border-radius:12px;
+    font-weight:600;
+}
+
+.join{
+    background:#fff;
+    color:#000;
+}
+
+.learn{
+    border:2px solid #fff;
+    color:#fff;
+}
